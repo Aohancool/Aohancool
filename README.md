@@ -12,6 +12,21 @@
 
 <img src="./assets/divider.svg" width="100%"/>
 
+## 🎓 Academic Profile
+
+**Yue Zhang** · AI Agent Engineer
+
+**Education**
+
+- M.Eng. in Artificial Intelligence, School of Computer Science, Wuhan University (2024–2026)
+- B.Eng. in Computer Science and Technology, School of Computer Science, Wuhan University (2020–2024)
+
+**Publications**
+
+- **Yue Zhang**, Yu Sun, Cheng Li, Yi Zhang, Juan Liu. [PMDNet: A Pathological Microscopic Image Deblurring Network Based on Frequency Domain Features](https://doi.org/10.1109/BIBM66473.2025.11356823). *IEEE BIBM*, 2025.
+
+<img src="./assets/divider.svg" width="100%"/>
+
 ## 🧑‍💻 About Me
 
 <p align="center">

@@ -24,6 +24,19 @@ CONFIG = {
     "motto": "Let agents do the boring parts.",
     "email": "",                        # 留空则不显示
     "blog": "",                         # 个人站点 / 博客，留空则不显示
+    # 学术信息（纯文本显示，供 OpenReview 等核验身份）
+    "full_name": "Yue Zhang",
+    "affiliation": "AI Agent Engineer",
+    "academic_email": "",               # 留空则不显示
+    "education": [
+        "M.Eng. in Artificial Intelligence, School of Computer Science, Wuhan University (2024–2026)",
+        "B.Eng. in Computer Science and Technology, School of Computer Science, Wuhan University (2020–2024)",
+    ],
+    "publications": [
+        "**Yue Zhang**, Yu Sun, Cheng Li, Yi Zhang, Juan Liu. "
+        "[PMDNet: A Pathological Microscopic Image Deblurring Network Based on Frequency Domain Features]"
+        "(https://doi.org/10.1109/BIBM66473.2025.11356823). *IEEE BIBM*, 2025.",
+    ],
 }
 # ===================================================================
 
@@ -464,6 +477,15 @@ def divider():
 
 
 # ------------------------------------------------------------------ README
+def academic(cfg):
+    rows = [f'**{cfg["full_name"]}** · {cfg["affiliation"]}']
+    if cfg["academic_email"]:
+        rows.append(f'📧 {cfg["academic_email"]}')
+    edu = "\n".join(f"- {e}" for e in cfg["education"])
+    pubs = "\n".join(f"- {x}" for x in cfg["publications"])
+    return "\n\n".join(["## 🎓 Academic Profile", *rows, "**Education**", edu, "**Publications**", pubs])
+
+
 def readme(cfg):
     u = cfg["github"]
     contact = []
@@ -494,6 +516,10 @@ def readme(cfg):
   <img src="https://img.shields.io/badge/🤖_Building-AI_Agents-a78bfa?style=for-the-badge&labelColor=0d1117"/>
   <img src="https://komarev.com/ghpvc/?username={u}&label=Profile%20views&color=f472b6&style=for-the-badge&labelColor=0d1117"/>{contact_html}
 </p>
+
+<img src="./assets/divider.svg" width="100%"/>
+
+{academic(cfg)}
 
 <img src="./assets/divider.svg" width="100%"/>
 
