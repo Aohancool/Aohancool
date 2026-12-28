@@ -16,6 +16,8 @@
 
 **Yue Zhang** · AI Agent Engineer
 
+ORCID: [0009-0004-4891-460X](https://orcid.org/0009-0004-4891-460X)
+
 **Education**
 
 - M.Eng. in Artificial Intelligence, School of Computer Science, Wuhan University (2024–2026)

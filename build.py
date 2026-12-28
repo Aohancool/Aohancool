@@ -28,6 +28,7 @@ CONFIG = {
     "full_name": "Yue Zhang",
     "affiliation": "AI Agent Engineer",
     "academic_email": "",               # 留空则不显示
+    "orcid": "0009-0004-4891-460X",     # 留空则不显示
     "education": [
         "M.Eng. in Artificial Intelligence, School of Computer Science, Wuhan University (2024–2026)",
         "B.Eng. in Computer Science and Technology, School of Computer Science, Wuhan University (2020–2024)",
@@ -481,6 +482,8 @@ def academic(cfg):
     rows = [f'**{cfg["full_name"]}** · {cfg["affiliation"]}']
     if cfg["academic_email"]:
         rows.append(f'📧 {cfg["academic_email"]}')
+    if cfg["orcid"]:
+        rows.append(f'ORCID: [{cfg["orcid"]}](https://orcid.org/{cfg["orcid"]})')
     edu = "\n".join(f"- {e}" for e in cfg["education"])
     pubs = "\n".join(f"- {x}" for x in cfg["publications"])
     return "\n\n".join(["## 🎓 Academic Profile", *rows, "**Education**", edu, "**Publications**", pubs])
